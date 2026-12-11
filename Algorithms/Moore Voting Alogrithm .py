@@ -20,7 +20,6 @@
 
 # // **Remember:** Every time we find a different element, we cancel out one occurrence of our current candidate. The element that survives is our potential majority element.
 
-
 class Solution:
     def majorityElement(self, nums: list[int]) -> int:
         freq = 0  
