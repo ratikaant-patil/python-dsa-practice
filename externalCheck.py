@@ -31,3 +31,6 @@ for i in tup2:
     val[chr(k)]=i
     k+=1
 print(val)
+
+
+
